@@ -1,5 +1,3 @@
-# Bing
-
 ## Bing\IndexedPages
 
 Scrape the number of indexed pages for a specific `host` found in the [bing](http://www.bing.com) index.
