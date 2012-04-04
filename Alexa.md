@@ -1,14 +1,14 @@
-# Alexa\TrafficRank
+## Alexa\TrafficRank
 
 This test scrapes the [Alexa](http://www.alexa.com) website for a specific `host` and stores the traffic rank value if found.
 
-## Parameters
+### Parameters
 
 * `host`: string
 * `country_code` string (optional)
 	country code of the country whichs traffic rank should be tracked
 	
-## Example
+### Example
 
 	array(
 		'test' => 'Alexa\TrafficRank',
