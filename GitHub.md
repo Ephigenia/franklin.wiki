@@ -1,15 +1,15 @@
-# GitHub\UserInfo
+## GitHub\UserInfo
 
 This test can track data of a github user. You can use this to track the number of followers, following users or public repositories of a single github user. The username can also be a organsiation’s name. This test uses SSL.
 
-## Parameters
+### Parameters
 
 * `username` (string)  
 	github username or organisation name
 * `key` (string, [`followers`, `following`, `public_repo`, `public_gist`])  
 	The name of the metric of this user which should be tracked.
 	
-## Example
+### Example
 
 	array(
 		'test' => 'GitHub\UserInfo',
@@ -19,11 +19,11 @@ This test can track data of a github user. You can use this to track the number 
 		),
 	),
 
-# GitHub\RepoInfo
+## GitHub\RepoInfo
 
 This test records information like te number of forks, open issues, watchers or size of a github repository. The `sloc` key also tracks the total number of code lines in the repository.
 
-## Parameters
+### Parameters
 
 * `username` (string)  
 	github username or organisation
@@ -32,7 +32,7 @@ This test records information like te number of forks, open issues, watchers or 
 * `key` (string, [`open_issues`, `watchers`, `forks`, `size`, `sloc`])  
 	The name of the metric of the repository which should be track.
 	
-## Example
+### Example
 
 	array(
 		'test' => 'GitHub\UserInfo',
