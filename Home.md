@@ -1,12 +1,36 @@
 # Franklin
 
-franklin is a library for storing and displaying various metrics aquired through different apis, web-services or scraped contents. Check the [franklin demo page](http://franklin2.marceleichner.de/) for a first impression.
+<img src="http://marceleichner.de/static/img/public/ca1920e3/620xauto/resize/franklin_creenshot_safari_iphone.jpg" />
 
-# Requirements
+franklin is a library for storing and displaying various metrics aquired through different web-services (apis) or by scraping web content. Check the [franklin demo page](http://franklin2.marceleichner.de/) for a first impression.
 
-* PHP 5.3 or later
-* PHP CURL module (e.g. "php5-curl" package)
-* Some tests need special modules installed, check their documentation for further info
+This wiki is still work in progress as the alpha is still in development.
+
+* [[Installation]]
+* [[Configuration]]
+* [[Usage]]
+* [[Tests]]
+	* [[Alexa]]
+	* [[Bing]]
+	* [[Compete]]
+	* [[Ebuzzing]]
+	* [[Facebook]]
+	* [[Feedburner]]
+	* [[GitHub]]
+	* [[Google]]
+	* [[Klout]]
+	* [[Lesercharts]]
+	* [[Mite]]
+	* [[Scrape]]
+	* [[Sistrix]]
+	* [[Soundcloud]]
+	* [[Twitter]]
+	* [[Vimeo]]
+	* [[Yahoo]] (Stock Quotes)
+	* [[Youtube]]
+	* [[XML]]
+* [[Extending]]
+	* [[Custom Test]]
 
 # Updates & Feedback
 

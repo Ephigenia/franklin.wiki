@@ -1,23 +1,53 @@
-# Facebook
-
-## Facebook Page Likes (Fan Count)
+# Facebook\PageLikes
 
 Detect the number of fans of a facebook page. This uses the open
 graph API and therefore the page must be public (not set to private and no
 age-restriction).
 
-* `id` id or name of the facebook group or page, copy the id or name from
-the uri when you’re on the facbeook page
+## Parameters
+* `id` (string)  
+	id or name of the facebook page (copy the id or name from  the uri when you’re on the facbeook page)
 
-## Facebook Page Talking About Count
+## Example
+
+	array(
+		'test' => 'Facebook\PageLikes',
+		'config' => array(
+			'id' => 'foobugs',
+		),
+	),
+
+# Facebook\PageTalkingAbout
 
 The Same like the Page Likes count test but tracking the "people talking about" number that facebook introduced 2010.
 
-* `id` id or name of the facebook group or page, copy the id or name from
-the uri when you’re on the facbeook page
+## Parameters
 
-## Facebook URL Like Count
+* `id` (string)  
+	id or name of the facebook page (copy the id or name from  the uri when you’re on the facbeook page)
 
-This test can track the number of likes posted on a specific URL.
+## Example
+
+	array(
+		'test' => 'Facebook\PageTalkingAbout',
+		'config' => array(
+			'id' => '1234567890',
+		),
+	),
+
+# Facebook\URLLikes
+
+Track the number of likes on facebook for a specific `url`.
+
+## Parameters
 
 * `url` The URLs who’s number of likes should be tracked
+
+## Example
+
+	array(
+		'test' => 'Facebook\URLLikes',
+		'config' => array(
+			'url' => 'http://www.spiegel.de',
+		),
+	),

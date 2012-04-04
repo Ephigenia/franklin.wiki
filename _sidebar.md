@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Installation]]
 * [[Configuration]]
+* [[Usage]]
 * [[Tests]]
 	* [[Alexa]]
 	* [[Bing]]
@@ -18,6 +19,7 @@
 	* [[Soundcloud]]
 	* [[Twitter]]
 	* [[Vimeo]]
+	* [[Yahoo]] (Stock Quotes)
 	* [[Youtube]]
 	* [[XML]]
 * [[Extending]]

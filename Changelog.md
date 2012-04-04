@@ -1,6 +1,7 @@
 # Changelog
 
 * 2012-04-04
+	* Added Yahoo\Finance\Quote Test that can record the quotes of a symbol.
 	* Added Mite\TimeEntries Test that stores minutes or revenue from a mite
 	account.
 	* Added graph rendering and detail pages for graphs

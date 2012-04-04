@@ -1,3 +1,9 @@
+# Requirements
+
+* PHP 5.3 or later
+* PHP CURL module (e.g. "php5-curl" package)
+* Some tests need special modules installed, check their documentation for further info
+
 # Installation
 
 1. copy all files into an extra directory in your webspace

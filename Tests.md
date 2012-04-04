@@ -22,3 +22,5 @@
 	[[Twitter]]
 	[[Vimeo]]
 	[[Youtube]]
+* Financial
+	[[Yahoo]]

@@ -1,16 +1,19 @@
-# Feedburner
+# Feedburner\Metric
 
-## Feedburner Subscribers
+This test uses the [Feedburner](http://www.feedburner.com)-API to store the number of subscribers (`circulation`) or `hits` on a feedburner feed.
 
-Number of [Feedburner](http://www.feedburner.com)-Feed subscribers.
-Make sure you enabled the Awareness API in the Feedburner configuration.
+## Parameters
 
-* `uri` Uri of the Feedburner-Feed, just copy the uri part of the URL
+* `uri`	(string)  
+	URI for the Feedburner RSS Feed
+* `type` (string, [`circulation`, `hits`]
 
-## Feedburner Hits
+## Example
 
-Number of Hits on a [Feedburner](http://www.feedburner.com)-Feed.
-Make sure you enabled the Awareness API in the Feedburner configuration.
-
-* `uri` Uri of the Feedburner feed, you can simply get it from a feedburner
-  URL
+	array(
+		'test' => 'Feedburner\Metric',
+		'config' => array(
+			'uri' => 'ephigenia-12345',
+			'type' => 'circulation',
+		),
+	),
