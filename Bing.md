@@ -1,12 +1,14 @@
-# Bing\IndexedPages
+# Bing
+
+## Bing\IndexedPages
 
 Scrape the number of indexed pages for a specific `host` found in the [bing](http://www.bing.com) index.
 
-## Parameters
+### Parameters
 
 * `host`: string
 
-## Example
+### Example
 
 	// example configuration
 	array(
@@ -16,15 +18,15 @@ Scrape the number of indexed pages for a specific `host` found in the [bing](htt
 		),
 	),
 
-## Bing\Results
+### Bing\Results
 
 Scrape the number of results found for a specific Query (`q`)`.
 
-## Parameters
+### Parameters
 
 * `q`: string
 
-## Example
+### Example
 
 	// example configuration
 	array(
