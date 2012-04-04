@@ -1,14 +1,14 @@
-# Feedburner\Metric
+## Feedburner\Metric
 
 This test uses the [Feedburner](http://www.feedburner.com)-API to store the number of subscribers (`circulation`) or `hits` on a feedburner feed.
 
-## Parameters
+### Parameters
 
 * `uri`	(string)  
 	URI for the Feedburner RSS Feed
 * `type` (string, [`circulation`, `hits`]
 
-## Example
+### Example
 
 	array(
 		'test' => 'Feedburner\Metric',
