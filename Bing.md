@@ -16,7 +16,7 @@ Scrape the number of indexed pages for a specific `host` found in the [bing](htt
 		),
 	),
 
-### Bing\Results
+## Bing\Results
 
 Scrape the number of results found for a specific Query (`q`)`.
 
