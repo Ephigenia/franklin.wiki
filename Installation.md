@@ -9,7 +9,7 @@
 1. copy all files into an extra directory in your webspace
 1. make the directory `/data` writable by the user running cron.php
 (see below)
-1. cp `/config/config.php.dist` to `/config/config.php` and edit it (more: [[Configuration]])
+1. cp `/config/config.php.dist` to `/config/config.php` and edit it (more about [[Configuration]])
 1. create a cron job that calls cron.php periodically (e.g. every 10mins)  
    example:  
 		`*/10 * * * * user  php5 -f /cron.php 2>&1 > /dev/null`
