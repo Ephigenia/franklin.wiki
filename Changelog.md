@@ -1,6 +1,9 @@
 # Changelog
 
-* 2012-04-04
+* 2012-04-07
+	* Added Battlefield3\Score test that counts various metrics for a bf3 user
+	* Added Flattr\Flattrs test that counts the number of flattr of a url or
+	flattr profile
 	* Added Yahoo\Finance\Quote Test that can record the quotes of a symbol.
 	* Added Mite\TimeEntries Test that stores minutes or revenue from a mite
 	account.

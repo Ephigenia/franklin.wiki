@@ -1,26 +1,29 @@
 # Tests
 
 * Generic
-	[[Scrape]]
-	[[XML]]
+	* [[Scrape]]
+	* [[XML]]
 * Websites
-	[[Alexa]]
-	[[Compete]]
-	[[Ebuzzing]]
-	[[Feedburner]]
-	[[GitHub]]
-	[[Lesercharts]]
-	[[Mite]]
+	* [[Alexa]]
+	* [[Compete]]
+	* [[Ebuzzing]]
+	* [[Feedburner]]
+	* [[Flattr]]
+	* [[GitHub]]
+	* [[Lesercharts]]
+	* [[Mite]]
 * SEO
-	[[Sistrix]]
-	[[Bing]]
-	[[Google]]
+	* [[Sistrix]]
+	* [[Bing]]
+	* [[Google]]
 * Social
-	[[Facebook]]
-	[[Klout]]
-	[[Soundcloud]]
-	[[Twitter]]
-	[[Vimeo]]
-	[[Youtube]]
+	* [[Facebook]]
+	* [[Klout]]
+	* [[Soundcloud]]
+	* [[Twitter]]
+	* [[Vimeo]]
+	* [[Youtube]]
 * Financial
-	[[Yahoo]]
+	* [[Yahoo]]
+* Games
+	* [[Battlefield3]]
