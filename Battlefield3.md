@@ -2,11 +2,12 @@
 
 ## Battlefield3\Score
 
-This test scrapes [BF3Stats.com](http://bf3stats.com/) for different metrics of a single [Battlefield3](http://www.battlefield.com/de/battlefield3) User.
+This test uses the [BF3Stats.com API](http://bf3stats.com/) for getting different metrics of a single [Battlefield3](http://www.battlefield.com/de/battlefield3) User.
 
 ### Parameters
 
-* `platform` (string, either [`360`, `ps3`, `pc`])
+* `platform` (string, either [`360`, `ps3`, `pc`])  
+	string that specifies the platform the player is playing on
 * `username` (string)  
 	name of the battlefield user on the plattform 
 * `key` (string, [`score`, `spm`, `rounds`, `wins`, `losses`, `skill`, `kills`, `deaths`, `headshots`, `accuracy`])  
