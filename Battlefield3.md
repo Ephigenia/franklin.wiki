@@ -10,7 +10,7 @@ This test uses the [BF3Stats.com API](http://bf3stats.com/) for getting differen
 	string that specifies the platform the player is playing on
 * `username` (string)  
 	name of the battlefield user on the plattform 
-* `key` (string, [`score`, `spm`, `rounds`, `wins`, `losses`, `skill`, `kills`, `deaths`, `headshots`, `accuracy`])  
+* `key` (string, [`score`, `spm`, `rounds`, `wins`, `losses`, `skill`, `kills`, `deaths`, `headshots`, `accuracy`, `elo`, `wlratio`, `kdratio`])  
 	The name of the metric of this user which should be tracked.
 
 ### Example
