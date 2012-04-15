@@ -1,0 +1,19 @@
+# XBox360
+
+# XBosx360\Score
+
+This tests scrape the the source of [live.xbox.com](live.xbox.com) with the given usertag/username and extract the score that is stored.
+
+### Parameters
+
+* `username`	(string)  
+	username of the user (usaully referred as usertag)
+
+### Example
+
+	array(
+		'test' => 'XBox360\Score',
+		'config' => array(
+			'username' => 'ephBox',
+		),
+	),

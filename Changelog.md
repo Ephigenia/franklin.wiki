@@ -1,5 +1,8 @@
 # Changelog
 
+* 2012-04-15
+	* added xbox 360 gamerscore test
+
 * 2012-04-07
 	* Added Battlefield3\Score test that counts various metrics for a bf3 user
 	* Added Flattr\Flattrs test that counts the number of flattr of a url or

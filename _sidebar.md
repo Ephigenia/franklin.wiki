@@ -23,6 +23,7 @@
 	* [[Vimeo]]
 	* [[Yahoo]] (Stock Quotes)
 	* [[Youtube]]
+	* [[XBox360]]
 	* [[XML]]
 * [[Extending]]
 	* [[Custom Test]]
