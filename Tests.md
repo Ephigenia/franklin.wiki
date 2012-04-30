@@ -27,4 +27,5 @@
 	* [[Yahoo]]
 * Gaming
 	* [[XBox360]]
+	* [[Playstation Network]]
 	* [[Battlefield3]]

@@ -1,6 +1,6 @@
 # XBox360
 
-# XBosx360\Score
+# XBosx360\Gamerscore
 
 This tests scrape the the source of [live.xbox.com](live.xbox.com) with the given usertag/username and extract the score that is stored.
 
@@ -12,7 +12,7 @@ This tests scrape the the source of [live.xbox.com](live.xbox.com) with the give
 ### Example
 
 	array(
-		'test' => 'XBox360\Score',
+		'test' => 'XBox360\Gamerscore',
 		'config' => array(
 			'username' => 'ephBox',
 		),

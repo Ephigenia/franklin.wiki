@@ -16,6 +16,7 @@
 	* [[Klout]]
 	* [[Lesercharts]]
 	* [[Mite]]
+	* [[Playstation Network]]
 	* [[Scrape]]
 	* [[Sistrix]]
 	* [[Soundcloud]]
