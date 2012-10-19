@@ -3,7 +3,7 @@
 * [[Configuration]]
 * [[Usage]]
 * [[Tests]]
-* [[Alexa]]
+	* [[Alexa]]
 	* [[Bing]]
 	* [[Battlefield3]]
 	* [[Compete]]
