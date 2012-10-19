@@ -3,7 +3,7 @@
 * [[Configuration]]
 * [[Usage]]
 * [[Tests]]
-	* [[Alexa]]
+* [[Alexa]]
 	* [[Bing]]
 	* [[Battlefield3]]
 	* [[Compete]]
@@ -11,8 +11,11 @@
 	* [[Facebook]]
 	* [[Feedburner]]
 	* [[Flattr]]
+	* [[Foursquare]] (planned)
 	* [[GitHub]]
 	* [[Google]]
+	* [[Google Play]] (planned)
+	* [[iTunes App]] (planned)
 	* [[Klout]]
 	* [[Lesercharts]]
 	* [[Mite]]
@@ -22,6 +25,7 @@
 	* [[Soundcloud]]
 	* [[Twitter]]
 	* [[Vimeo]]
+	* [[Wordpress Plugin]] (planned)
 	* [[Yahoo]] (Stock Quotes)
 	* [[Youtube]]
 	* [[XBox360]]

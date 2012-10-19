@@ -18,8 +18,11 @@ This wiki is still work in progress as the alpha is still in development.
 	* [[Facebook]]
 	* [[Feedburner]]
 	* [[Flattr]]
+	* [[Foursquare]] (planned)
 	* [[GitHub]]
 	* [[Google]]
+	* [[Google Play]] (planned)
+	* [[iTunes App]] (planned)
 	* [[Klout]]
 	* [[Lesercharts]]
 	* [[Mite]]
@@ -29,6 +32,7 @@ This wiki is still work in progress as the alpha is still in development.
 	* [[Soundcloud]]
 	* [[Twitter]]
 	* [[Vimeo]]
+	* [[Wordpress Plugin]] (planned)
 	* [[Yahoo]] (Stock Quotes)
 	* [[Youtube]]
 	* [[XBox360]]
