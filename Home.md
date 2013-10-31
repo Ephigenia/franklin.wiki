@@ -1,7 +1,5 @@
 # Franklin
 
-<img src="http://marceleichner.de/static/img/public/ca1920e3/620xauto/resize/franklin_creenshot_safari_iphone.jpg" />
-
 franklin is a library for storing and displaying various metrics aquired through different web-services (apis) or by scraping web content. Check the [franklin demo page](http://franklin2.marceleichner.de/) for a first impression.
 
 This wiki is still work in progress as the alpha is still in development.
