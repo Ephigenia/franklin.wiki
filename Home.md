@@ -16,7 +16,6 @@ This wiki is still work in progress as the alpha is still in development.
 	* [[Compete]]
 	* [[Ebuzzing]]
 	* [[Facebook]]
-	* [[Feedburner]]
 	* [[Flattr]]
 	* [[Foursquare]] (planned)
 	* [[GitHub]]

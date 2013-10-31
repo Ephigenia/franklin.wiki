@@ -9,7 +9,6 @@
 	* [[Compete]]
 	* [[Ebuzzing]]
 	* [[Facebook]]
-	* [[Feedburner]]
 	* [[Flattr]]
 	* [[Foursquare]] (planned)
 	* [[GitHub]]
