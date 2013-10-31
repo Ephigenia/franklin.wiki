@@ -25,7 +25,6 @@ This wiki is still work in progress as the alpha is still in development.
 	* [[Klout]]
 	* [[Lesercharts]]
 	* [[Mite]]
-	* [[Playstation Network]]
 	* [[Scrape]]
 	* [[Sistrix]]
 	* [[Soundcloud]]
