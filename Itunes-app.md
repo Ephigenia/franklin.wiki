@@ -1,33 +1,34 @@
-# iTunes Application Information
+# Google Play Store
 
-Uses the itunes search API to record some metrics about an app from the app store.
+## Application Information
 
-* `id`  
-  *Required* **integer** or **string**  
-  This should be the applications’s id. You can get you applications’s id f.e. from the store URLs. Alternativly you can specify a search term string. If multiple results are found the first one is taken.
+Scrapes the detail page of an applicatoin from the google play store and tracks average user rating or user rating count.
+
+### Parameters 
+
+* `bundleIdentifier`  
+  *Required* **string**  
+  The bundleidentifier of the application. You can take this from the URL when you have the detail page of the application in the play store. It looks like a revers domain name. Something like `com.company.appname`
 * `key`  
-  *Required* **string**
+  *Required* **string**  
   This is the metric that you want to track. There are multiple options:
-     * `price` (default)
+     * `userRatingCount` (default)
      * `averageUserRating`
-     * `averageUserRatingForCurrentVersion`
-     * `userRatingCount`
-     * `userRatingCountForCurrentVersion`
 * `country`  
-  *Required* **string*, default: `de`
+  *Required (default: `de`)* **string** 
   The country code which should be used when searching for the application.
 
 ## Example Config Snippet
 
-The following example will track the `averageUserRating` for the Instagram Application: 
+The following example will track the `averageUserRating` for the Instagram Application in the german google play store: 
 
 ```php
 <?php
 array(
-    'test' => 'Itunes\ApplicationInfo',
+    'test' => 'PlayStore\ApplicationInfo',
     'config' => array(
-        'id' => 389801252, // instagram’s app store id
-        'country' => 'us',
+        'bundleIdentifier' => 'com.instagram.android',
+        'country' => 'de',
         'key' => 'averageUserRating',
     ),
 ),
