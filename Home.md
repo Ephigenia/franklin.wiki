@@ -18,7 +18,7 @@ This wiki is still work in progress as the alpha is still in development.
 	* [[Foursquare]] (planned)
 	* [[GitHub]]
 	* [[Google]]
-	* [[Google Play]] (planned)
+	* [[Google Play]]
 	* [[iTunes App]]
 	* [[Klout]]
 	* [[Lesercharts]]
