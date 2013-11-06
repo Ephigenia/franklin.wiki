@@ -13,8 +13,8 @@
 	* [[Foursquare]] (planned)
 	* [[GitHub]]
 	* [[Google]]
-	* [[Google Play]] (planned)
-	* [[iTunes App]] (planned)
+	* [[Google Play]]
+	* [[iTunes App]]
 	* [[Klout]]
 	* [[Lesercharts]]
 	* [[Mite]]
