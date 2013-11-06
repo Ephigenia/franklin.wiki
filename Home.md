@@ -19,7 +19,7 @@ This wiki is still work in progress as the alpha is still in development.
 	* [[GitHub]]
 	* [[Google]]
 	* [[Google Play]] (planned)
-	* [[iTunes App]] (planned)
+	* [[iTunes App]]
 	* [[Klout]]
 	* [[Lesercharts]]
 	* [[Mite]]
