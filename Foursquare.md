@@ -9,7 +9,6 @@
   *Required* **string**  
     * `checkins` (default)
     * `people`
-    * `herenow`
 
 ### Example Configuration
 
