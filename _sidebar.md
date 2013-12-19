@@ -14,6 +14,7 @@
 	* [[GitHub]]
 	* [[Google]]
 	* [[Google Play]]
+	* [[Instagram]]
 	* [[iTunes App]]
 	* [[Klout]]
 	* [[Lesercharts]]
