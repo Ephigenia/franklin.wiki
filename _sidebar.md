@@ -10,7 +10,7 @@
 	* [[Ebuzzing]]
 	* [[Facebook]]
 	* [[Flattr]]
-	* [[Foursquare]] (planned)
+	* [[Foursquare]]
 	* [[GitHub]]
 	* [[Google]]
 	* [[Google Play]]
