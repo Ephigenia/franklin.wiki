@@ -1,4 +1,4 @@
-# Google Play Store
+# iTunes Store Application
 
 ## Application Information
 
