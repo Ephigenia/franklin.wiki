@@ -20,6 +20,7 @@
 	* [[Lesercharts]]
 	* [[Mite]]
 	* [[Scrape]]
+	* [[Slideshare]]
 	* [[Sistrix]]
 	* [[Soundcloud]]
 	* [[Twitter]]

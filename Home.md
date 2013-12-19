@@ -26,6 +26,7 @@ This wiki is still work in progress as the alpha is still in development.
 	* [[Mite]]
 	* [[Scrape]]
 	* [[Sistrix]]
+	* [[Slideshare]]
 	* [[Soundcloud]]
 	* [[Twitter]]
 	* [[Vimeo]]
