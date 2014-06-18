@@ -1,5 +1,10 @@
 # Changelog
 
+* 2014-06-18 0.3.4
+	* Adds Spotify ArtistPopularity test
+
+[..gap..in...the.changelog...sorry]
+
 * 2012-04-15
 	* added xbox 360 gamerscore test
 
