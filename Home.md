@@ -31,8 +31,8 @@ This wiki is still work in progress as the alpha is still in development.
 	* [[Soundcloud]]
 	* [[Twitter]]
 	* [[Vimeo]]
-	* [[Wordpress Plugin]] (planned)
-	* [[Yahoo]] (Stock Quotes)
+	* [[Wordpress Plugin]]
+	* [[Yahoo]] Stock Quotes
 	* [[Youtube]]
 	* [[XBox360]]
 	* [[XML]]

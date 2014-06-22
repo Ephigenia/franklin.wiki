@@ -22,11 +22,12 @@
 	* [[Scrape]]
 	* [[Slideshare]]
 	* [[Sistrix]]
+	* [[Spotify]]
 	* [[Soundcloud]]
 	* [[Twitter]]
 	* [[Vimeo]]
-	* [[Wordpress Plugin]] (planned)
-	* [[Yahoo]] (Stock Quotes)
+	* [[Wordpress Plugin]]
+	* [[Yahoo]] Stock Quotes
 	* [[Youtube]]
 	* [[XBox360]]
 	* [[XML]]
