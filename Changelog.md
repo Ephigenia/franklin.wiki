@@ -1,6 +1,9 @@
 # Changelog
 
-* 2014-06-18 0.3.4
+* 2014-06-22 0.5.0
+	* Adds Wordpress plugin stats test
+
+* 2014-06-18 0.4.0
 	* Adds Spotify ArtistPopularity test
 
 [..gap..in...the.changelog...sorry]
