@@ -5,6 +5,7 @@
 Scrapes the number of followers or views (in total) of a specific youtube user / channel.
 
 ### Parameters
+
 * `username` (string)  
 	id or username of the youtube user / channel who’s views or followers should get tracked
 * `key` (string)  
@@ -12,6 +13,7 @@ Scrapes the number of followers or views (in total) of a specific youtube user /
 
 ### Example
 
+The following example will track the number of followers of the official [Psy Youtube Channel](https://www.youtube.com/channel/UCrDkAvwZum-UTjHmzDI2iIw)
 	array(
 		'test' => 'Youtube\ChannelInfo',
 		'config' => array(
