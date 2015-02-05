@@ -15,6 +15,7 @@ This wiki is still work in progress as the alpha is still in development.
 	* [[Ebuzzing]]
 	* [[Facebook]]
 	* [[Flattr]]
+	* [[Flipboard]]
 	* [[Foursquare]]
 	* [[GitHub]]
 	* [[Google]]

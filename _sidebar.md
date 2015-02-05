@@ -10,6 +10,7 @@
 	* [[Ebuzzing]]
 	* [[Facebook]]
 	* [[Flattr]]
+	* [[Flipboard]]
 	* [[Foursquare]]
 	* [[GitHub]]
 	* [[Google]]
