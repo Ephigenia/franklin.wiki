@@ -10,8 +10,7 @@
 * `key`  
   *Required* **string**  
     * `total_downloads` (default)
-    * `average_downloads` this should be the average downloads per week or so
-    * `hits` should be the number of visits to the plugin’s info page
+    * `downloads_yesterday` total number of downloads yesterday
     * `num_ratings` number of ratings received for the plugin by users
     * `rating` calculated rating for the plugin. The website is showing 0-5 stars but internally they seem to store a value from 0 - 100.
 
